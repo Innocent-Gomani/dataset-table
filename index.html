@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GIS Dataset Table</title>
+<style>
+  body { font-family: Arial, sans-serif; }
+  #popup {
+    display: none;
+    position: fixed;
+    top: 10%;
+    left: 10%;
+    width: 80%;
+    height: 80%;
+    background: white;
+    border: 2px solid #333;
+    overflow: auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  .close-btn {
+    float: right;
+    cursor: pointer;
+    color: red;
+    font-weight: bold;
+  }
+</style>
+</head>
+
+<body>
+
+<a href="#" onclick="document.getElementById('popup').style.display='block'">
+  Click here to view dataset table
+</a>
+
+<div id="popup">
+  <span class="close-btn" onclick="document.getElementById('popup').style.display='none'">[Close]</span>
+
+  <h2>GIS Dataset Table</h2>
+
+  <table>
+    <tr>
+      <th>Criteria</th>
+      <th>Dataset</th>
+      <th>Direct Access Link</th>
+    </tr>
+
+    <tr>
+      <td>Geology</td>
+      <td>Malawi Lithology Data</td>
+      <td><a href="https://data.isric.org/geonetwork/srv/eng/catalog.search#/search" target="_blank">ISRIC Data Hub</a></td>
+    </tr>
+
+    <tr>
+      <td>Rainfall</td>
+      <td>PERSIANN-CCS</td>
+      <td><a href="https://chrsdata.eng.uci.edu/" target="_blank">CHRS Data Portal</a></td>
+    </tr>
+
+    <tr>
+      <td>Lineament Density</td>
+      <td>SRTM 30m DEM</td>
+      <td><a href="https://earthexplorer.usgs.gov/" target="_blank">USGS EarthExplorer</a></td>
+    </tr>
+
+    <tr>
+      <td>Soil Type</td>
+      <td>Malawi Soil Data</td>
+      <td><a href="https://soilgrids.org" target="_blank">SoilGrids</a></td>
+    </tr>
+
+    <tr>
+      <td>Slope</td>
+      <td>SRTM 30m DEM</td>
+      <td><a href="https://qgis.org/download/" target="_blank">QGIS Download</a></td>
+    </tr>
+
+    <tr>
+      <td>Land Use / Land Cover</td>
+      <td>Sentinel-2 L2A</td>
+      <td><a href="https://earthengine.google.com/" target="_blank">Google Earth Engine</a></td>
+    </tr>
+
+    <tr>
+      <td>Drainage Density</td>
+      <td>SRTM 30m DEM</td>
+      <td><a href="https://earthexplorer.usgs.gov/" target="_blank">USGS EarthExplorer</a></td>
+    </tr>
+
+    <tr>
+      <td>Distance to River</td>
+      <td>Malawi Rivers Layer</td>
+      <td><a href="https://www.masdap.mw" target="_blank">MASDAP</a></td>
+    </tr>
+
+    <tr>
+      <td>Elevation</td>
+      <td>SRTM 30m DEM</td>
+      <td><a href="https://earthexplorer.usgs.gov/" target="_blank">USGS EarthExplorer</a></td>
+    </tr>
+
+    <tr>
+      <td>Distance to Household</td>
+      <td>Malawi Villages Dataset</td>
+      <td><a href="https://www.masdap.mw" target="_blank">MASDAP</a></td>
+    </tr>
+
+    <tr>
+      <td>Distance to Roads</td>
+      <td>Malawi Roads Dataset</td>
+      <td><a href="https://www.masdap.mw" target="_blank">MASDAP</a></td>
+    </tr>
+
+  </table>
+</div>
+
+</body>
+</html>
